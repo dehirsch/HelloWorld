@@ -1,0 +1,14 @@
+/home/dehir/hellow-world-dotnet/HelloWorld/bin/Debug/net8.0/HelloWorld
+/home/dehir/hellow-world-dotnet/HelloWorld/bin/Debug/net8.0/HelloWorld.deps.json
+/home/dehir/hellow-world-dotnet/HelloWorld/bin/Debug/net8.0/HelloWorld.runtimeconfig.json
+/home/dehir/hellow-world-dotnet/HelloWorld/bin/Debug/net8.0/HelloWorld.dll
+/home/dehir/hellow-world-dotnet/HelloWorld/bin/Debug/net8.0/HelloWorld.pdb
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/HelloWorld.AssemblyInfoInputs.cache
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/HelloWorld.AssemblyInfo.cs
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/HelloWorld.csproj.CoreCompileInputs.cache
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/HelloWorld.dll
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/refint/HelloWorld.dll
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/HelloWorld.pdb
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/HelloWorld.genruntimeconfig.cache
+/home/dehir/hellow-world-dotnet/HelloWorld/obj/Debug/net8.0/ref/HelloWorld.dll
